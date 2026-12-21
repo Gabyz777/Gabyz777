@@ -1,6 +1,6 @@
-# Seja Bem-Vindo(a)! ✨
+# Seja Bem-Vindo(a)!
 
-👩‍💻Meu nome é Gabrielly, Formada em Desenvolvimento de Sistemas pelo SENAI Valinhos, em busca da primeira oportunidade em TI. Estou buscando sempre aprender e aprimorar meus conhecimentos na área de desenvolvimento.
+Meu nome é Gabrielly, Formada em Desenvolvimento de Sistemas pelo SENAI Valinhos, em busca da primeira oportunidade em TI. Estou buscando sempre aprender e aprimorar meus conhecimentos na área de desenvolvimento.
 
 # Redes Sociais
 <div align="left" style="margin: 30px 0;">
