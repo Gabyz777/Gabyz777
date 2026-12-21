@@ -21,7 +21,7 @@
 
 ### 🤖 Linguagens e Tecnologias
 
-![My Skills](https://skillicons.dev/icons?i=js,react,python,git,html,css)
+![My Skills](https://skillicons.dev/icons?i=js,react,git,html,css,sql)
 
 <br/>
 
