@@ -2,7 +2,7 @@
 
 👩‍💻Meu nome é Gabrielly, Formada em Desenvolvimento de Sistemas pelo SENAI Valinhos, em busca da primeira oportunidade em TI. Estou buscando sempre aprender e aprimorar meus conhecimentos na área de desenvolvimento.
 
-# 💜Redes Sociais
+# Redes Sociais
 <div align="left" style="margin: 30px 0;">
   <a href="https://www.linkedin.com/in/gabrielly-dias-mendes-4ba71834b" target="_blank">
     <img src="https://img.icons8.com/ios/35/9370DB/linkedin.png" alt="LinkedIn">
@@ -18,7 +18,7 @@
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" height=0.4/>
 
 
-### 🤖 Linguagens e Tecnologias
+### Linguagens e Tecnologias
 
 ![My Skills](https://skillicons.dev/icons?i=js,react,html,css)
 
