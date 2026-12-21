@@ -40,5 +40,3 @@
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Gabyz777/Gabyz777/output/github-contribution-grid-snake.svg">
 </picture>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" height=0.4/>
-
